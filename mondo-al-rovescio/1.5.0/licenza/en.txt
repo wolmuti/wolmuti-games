@@ -1,0 +1,48 @@
+WOLMUTI’S BACK-TO-FRONT WORLD
+Licence
+Terms version: 1 – December 2026
+© 2026 Fly System di Toto Alex – wolmuti
+
+By playing in the browser, or by installing or launching the app (the “Software”), you accept these terms. If you do not accept them, do not use the Software.
+
+1. OWNER
+The Software is developed and distributed under the name wolmuti by Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Italy, VAT no. IT04244390284 (“wolmuti”, “we”). Contact: support@wolmuti.com – website: wolmuti.com.
+
+2. FREE LICENCE
+wolmuti grants you a free, non-exclusive and non-transferable licence to install and use the Software. You may not sell, rent or distribute it as your own product, nor remove the references to wolmuti. All rights not expressly granted remain with wolmuti.
+
+3. NO PURCHASES AND NO ADVERTISING
+The game is complete and free. It contains no purchases, advertising or subscriptions.
+
+4. NO WARRANTY
+The Software is provided free of charge “as is”. To the extent permitted by law, wolmuti does not guarantee that it will work without errors or interruptions, on every device and browser, or that saved progress will not be lost.
+
+5. LIMITATION OF LIABILITY
+To the extent permitted by law, wolmuti is not liable for damage arising from using or being unable to use the Software. This does not affect liability for wilful misconduct or gross negligence, any other liability that the law does not allow to be excluded, or the rights of consumers.
+
+6. FAIR USE
+Use the Software lawfully. Do not modify it to harm other people or to spread harmful programs.
+
+7. YOUR DATA
+Progress and settings stay on your device. If you choose to join the world leaderboard, the game sends wolmuti.com the name you chose or were given, your points and the worlds completed; your name and points are visible to everyone. You can delete them from the game at any time. The code for continuing on another device contains only the world you reached and your stars.
+
+8. WHERE TO DOWNLOAD IT
+Download the Software only from wolmuti.com, from wolmuti’s official pages or from the app stores where we publish it. wolmuti is not responsible for copies obtained elsewhere or modified by others. Next to the files you will find their SHA-256 checksum.
+
+9. REPORTS
+“Report a bug” opens your mail app with a message already written, which you can read and change. It is sent only if you send it. We use what you write to reply and to fix the game.
+
+10. THIRD-PARTY COMPONENTS
+The Software includes the Fredoka font, © 2016 The Fredoka Project Authors, under the SIL Open Font License 1.1, which remains in force for that component. The text is in the game and next to the files.
+
+11. ARTIFICIAL INTELLIGENCE
+The game was imagined by us and made with the help of artificial intelligence: code, drawings, texts and music. There is no artificial intelligence to talk to in the game.
+
+12. CHANGES AND UPDATES
+wolmuti may update, suspend or discontinue the Software and update these terms. New terms apply from the version that contains them. The Software is free: wolmuti has no obligation to provide support or updates.
+
+13. GOVERNING LAW AND JURISDICTION
+These terms are governed by Italian law. Any dispute falls under the jurisdiction of the court of Padua. If you are a consumer, the court of your place of residence or domicile has jurisdiction. If a clause is not valid, the others remain valid.
+
+14. LANGUAGE AND APPROVAL
+If translations differ, the Italian text prevails. Pursuant to articles 1341 and 1342 of the Italian Civil Code you specifically approve clauses 4 (no warranty), 5 (limitation of liability), 12 (changes) and 13 (law and jurisdiction).

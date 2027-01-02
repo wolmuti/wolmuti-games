@@ -1,0 +1,107 @@
+[
+ {
+  "id": 3,
+  "lang": "it",
+  "replace": [
+   [
+    "L’app per Android non raccoglie e non invia alcun dato, non usa internet e non chiede permessi.",
+    "Il gioco non invia dati, salvo ciò che serve alla classifica se scegli di entrarci (vedi “Classifica dei giochi”). Dalla versione 1.5.0 l’app per Android usa internet solo per questo."
+   ],
+   [
+    "progressi, disegni e impostazioni",
+    "progressi, disegni, impostazioni e, se entri in classifica, il codice giocatore"
+   ],
+   [
+    "I dati di uso giornaliero si cancellano dopo 24 mesi senza attività.",
+    "I dati di uso giornaliero si cancellano dopo 24 mesi senza attività. I dati della classifica si cancellano quando esci o dopo 24 mesi senza giocare."
+   ]
+  ],
+  "before": "Sicurezza.",
+  "item": "<strong>Classifica dei giochi.</strong> Alcuni giochi hanno una classifica mondiale. Ci entri solo se lo scegli, con un nickname o come guest con un nome creato dal sistema. Conserviamo nome, gioco, punteggio migliore con la sua data, livelli completati, giorno dell’ultimo uso e l’impronta non reversibile di un codice casuale, che resta sul tuo dispositivo e ti riconosce. Non chiediamo nome vero, email o età. Nome e punteggio sono visibili a tutti: non usare il tuo nome vero. Se hai meno di 14 anni, entra solo con il permesso di un genitore. Contro gli abusi l’indirizzo IP, trasformato in un’impronta, serve a contare le richieste per un’ora al massimo e si cancella entro il giorno dopo. Con “Esci dalla classifica” nel gioco cancelli subito tutto.",
+  "basis": "Classifica dei giochi: consenso, che puoi revocare in ogni momento uscendo dalla classifica (art. 6.1.a GDPR)."
+ },
+ {
+  "id": 88,
+  "lang": "en",
+  "replace": [
+   [
+    "The Android app does not collect or send any data, does not use the internet and asks for no permissions.",
+    "The game sends no data except what the leaderboard needs if you choose to join it (see “Game leaderboard”). From version 1.5.0 the Android app uses the internet only for this."
+   ],
+   [
+    "progress, pictures and settings",
+    "progress, pictures, settings and, if you join the leaderboard, your player code"
+   ],
+   [
+    "Daily use data is deleted after 24 months without activity.",
+    "Daily use data is deleted after 24 months without activity. Leaderboard data is deleted when you leave or after 24 months without playing."
+   ]
+  ],
+  "before": "Security.",
+  "item": "<strong>Game leaderboard.</strong> Some games have a world leaderboard. You join it only if you choose to, with a nickname or as a guest with a name created by the system. We store the name, the game, the best score and its date, the levels completed, the day of last use and the irreversible fingerprint of a random code, which stays on your device and recognises you. We do not ask for your real name, email or age. Your name and score are visible to everyone: do not use your real name. If you are under 14, join only with a parent’s permission. To prevent abuse, the IP address, turned into a fingerprint, is used to count requests for one hour at most and is deleted by the following day. “Leave the leaderboard” in the game deletes everything at once.",
+  "basis": "Game leaderboard: consent, which you can withdraw at any time by leaving the leaderboard (Art. 6(1)(a) GDPR)."
+ },
+ {
+  "id": 211,
+  "lang": "fr",
+  "replace": [
+   [
+    "L’application Android ne collecte ni n’envoie aucune donnée, n’utilise pas Internet et ne demande aucune autorisation.",
+    "Le jeu n’envoie aucune donnée, sauf ce qui est nécessaire au classement si vous choisissez d’y entrer (voir « Classement des jeux »). Depuis la version 1.5.0, l’application Android utilise Internet uniquement pour cela."
+   ],
+   [
+    "la progression, les dessins et les réglages",
+    "la progression, les dessins, les réglages et, si vous entrez dans le classement, le code joueur"
+   ],
+   [
+    "Les données d’utilisation quotidienne sont supprimées après 24 mois sans activité.",
+    "Les données d’utilisation quotidienne sont supprimées après 24 mois sans activité. Les données du classement sont supprimées lorsque vous le quittez ou après 24 mois sans jouer."
+   ]
+  ],
+  "before": "Sécurité.",
+  "item": "<strong>Classement des jeux.</strong> Certains jeux ont un classement mondial. Vous n’y entrez que si vous le choisissez, avec un pseudo ou en mode invité avec un nom créé par le système. Nous conservons le nom, le jeu, le meilleur score et sa date, les niveaux terminés, le jour de la dernière utilisation et l’empreinte irréversible d’un code aléatoire, qui reste sur votre appareil et vous reconnaît. Nous ne demandons ni vrai nom, ni e-mail, ni âge. Le nom et le score sont visibles par tous : n’utilisez pas votre vrai nom. Si vous avez moins de 14 ans, entrez seulement avec l’accord d’un parent. Contre les abus, l’adresse IP, transformée en empreinte, sert à compter les demandes pendant une heure au maximum et est supprimée au plus tard le lendemain. « Quitter le classement » dans le jeu supprime tout immédiatement.",
+  "basis": "Classement des jeux : consentement, que vous pouvez retirer à tout moment en quittant le classement (art. 6, par. 1, point a) du RGPD)."
+ },
+ {
+  "id": 212,
+  "lang": "pt",
+  "replace": [
+   [
+    "A app Android não recolhe nem envia dados, não usa a internet e não pede permissões.",
+    "O jogo não envia dados, exceto o necessário para a classificação, se escolher entrar nela (ver “Classificação dos jogos”). A partir da versão 1.5.0, a app Android usa a internet apenas para isso."
+   ],
+   [
+    "o progresso, os desenhos e as definições",
+    "o progresso, os desenhos, as definições e, se entrar na classificação, o código de jogador"
+   ],
+   [
+    "Os dados de utilização diária são apagados após 24 meses sem atividade.",
+    "Os dados de utilização diária são apagados após 24 meses sem atividade. Os dados da classificação são apagados quando sai ou após 24 meses sem jogar."
+   ]
+  ],
+  "before": "Segurança.",
+  "item": "<strong>Classificação dos jogos.</strong> Alguns jogos têm uma classificação mundial. Só entra se o escolher, com uma alcunha ou como convidado com um nome criado pelo sistema. Guardamos o nome, o jogo, a melhor pontuação e a sua data, os níveis concluídos, o dia da última utilização e a impressão irreversível de um código aleatório, que fica no seu dispositivo e o identifica. Não pedimos nome verdadeiro, email nem idade. O nome e a pontuação são visíveis para todos: não use o seu nome verdadeiro. Se tiver menos de 14 anos, entre apenas com autorização dos pais. Contra abusos, o endereço IP, transformado numa impressão, serve para contar os pedidos durante uma hora, no máximo, e é apagado até ao dia seguinte. “Sair da classificação” no jogo apaga tudo de imediato.",
+  "basis": "Classificação dos jogos: consentimento, que pode retirar a qualquer momento saindo da classificação (art. 6.º, n.º 1, alínea a), do RGPD)."
+ },
+ {
+  "id": 213,
+  "lang": "es",
+  "replace": [
+   [
+    "La app de Android no recoge ni envía datos, no usa internet y no pide permisos.",
+    "El juego no envía datos, salvo lo necesario para la clasificación si eliges entrar en ella (ver “Clasificación de los juegos”). Desde la versión 1.5.0, la app de Android usa internet solo para esto."
+   ],
+   [
+    "el progreso, los dibujos y los ajustes",
+    "el progreso, los dibujos, los ajustes y, si entras en la clasificación, el código de jugador"
+   ],
+   [
+    "Los datos de uso diario se borran tras 24 meses sin actividad.",
+    "Los datos de uso diario se borran tras 24 meses sin actividad. Los datos de la clasificación se borran cuando sales o tras 24 meses sin jugar."
+   ]
+  ],
+  "before": "Seguridad.",
+  "item": "<strong>Clasificación de los juegos.</strong> Algunos juegos tienen una clasificación mundial. Solo entras si lo eliges, con un apodo o como invitado con un nombre creado por el sistema. Guardamos el nombre, el juego, la mejor puntuación y su fecha, los niveles completados, el día del último uso y la huella irreversible de un código aleatorio, que se queda en tu dispositivo y te reconoce. No pedimos nombre real, correo ni edad. El nombre y la puntuación son visibles para todos: no uses tu nombre real. Si tienes menos de 14 años, entra solo con permiso de tu madre o de tu padre. Contra los abusos, la dirección IP, convertida en una huella, sirve para contar las solicitudes durante una hora como máximo y se borra a más tardar al día siguiente. “Salir de la clasificación” en el juego lo borra todo al momento.",
+  "basis": "Clasificación de los juegos: consentimiento, que puedes retirar en cualquier momento saliendo de la clasificación (art. 6.1.a del RGPD)."
+ }
+]

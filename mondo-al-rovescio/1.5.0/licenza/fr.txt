@@ -1,0 +1,48 @@
+WOLMUTI, LE MONDE TÊTE EN BAS
+Licence d’utilisation
+Version des conditions : 1 – décembre 2026
+© 2026 Fly System di Toto Alex – wolmuti
+
+En jouant dans le navigateur, ou en installant ou en lançant l’app (le « Logiciel »), tu acceptes ces conditions. Si tu ne les acceptes pas, n’utilise pas le Logiciel.
+
+1. TITULAIRE
+Le Logiciel est développé et distribué sous le nom wolmuti par Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Italie, n° de TVA IT04244390284 (« wolmuti », « nous »). Contact : support@wolmuti.com – site : wolmuti.com.
+
+2. LICENCE GRATUITE
+wolmuti t’accorde une licence gratuite, non exclusive et non transférable pour installer et utiliser le Logiciel. Tu ne peux pas le vendre, le louer ou le distribuer comme ton propre produit, ni retirer les références à wolmuti. Tous les droits non accordés expressément restent à wolmuti.
+
+3. AUCUN ACHAT ET AUCUNE PUBLICITÉ
+Le jeu est complet et gratuit. Il ne contient ni achats, ni publicité, ni abonnements.
+
+4. AUCUNE GARANTIE
+Le Logiciel est fourni gratuitement « tel quel ». Dans les limites permises par la loi, wolmuti ne garantit pas qu’il fonctionne sans erreur ni interruption, sur tous les appareils et navigateurs, ni que la progression enregistrée ne soit jamais perdue.
+
+5. LIMITATION DE RESPONSABILITÉ
+Dans les limites permises par la loi, wolmuti ne répond pas des dommages liés à l’utilisation ou à l’impossibilité d’utiliser le Logiciel. Restent réservés la faute intentionnelle, la faute lourde, toute autre responsabilité que la loi ne permet pas d’exclure et les droits des consommateurs.
+
+6. BON USAGE
+Utilise le Logiciel dans le respect de la loi. Ne le modifie pas pour nuire à d’autres personnes ou pour diffuser des programmes malveillants.
+
+7. TES DONNÉES
+La progression et les réglages restent sur ton appareil. Si tu choisis d’entrer dans le classement mondial, le jeu envoie à wolmuti.com le nom choisi ou attribué, les points et les mondes terminés ; le nom et les points sont visibles par tous. Tu peux les supprimer depuis le jeu à tout moment. Le code pour continuer sur un autre appareil contient seulement le monde atteint et les étoiles.
+
+8. OÙ LE TÉLÉCHARGER
+Télécharge le Logiciel uniquement sur wolmuti.com, sur les espaces officiels de wolmuti ou dans les boutiques d’applications où nous le publions. wolmuti ne répond pas des copies obtenues ailleurs ou modifiées par d’autres. À côté des fichiers se trouve leur empreinte SHA-256.
+
+9. SIGNALEMENTS
+« Signaler un bug » ouvre ton application de messagerie avec un message déjà écrit, que tu peux lire et modifier. Il ne part que si tu l’envoies. Nous utilisons ce que tu écris pour répondre et corriger le jeu.
+
+10. COMPOSANTS TIERS
+Le Logiciel contient la police Fredoka, © 2016 The Fredoka Project Authors, sous licence SIL Open Font License 1.1, qui reste valable pour ce composant. Le texte se trouve dans le jeu et à côté des fichiers.
+
+11. INTELLIGENCE ARTIFICIELLE
+Le jeu est imaginé par nous et réalisé avec l’aide de l’intelligence artificielle : code, dessins, textes et musique. Il n’y a pas d’intelligence artificielle avec laquelle parler dans le jeu.
+
+12. MODIFICATIONS ET MISES À JOUR
+wolmuti peut mettre à jour, suspendre ou arrêter le Logiciel et mettre à jour ces conditions. Les nouvelles conditions valent à partir de la version qui les contient. Le Logiciel est gratuit : wolmuti n’est pas tenue de fournir une assistance ou des mises à jour.
+
+13. LOI APPLICABLE ET TRIBUNAL
+Ces conditions sont régies par la loi italienne. Tout litige relève du tribunal de Padoue. Si tu es un consommateur, le tribunal de ton lieu de résidence ou de domicile est compétent. Si une clause n’est pas valable, les autres le restent.
+
+14. LANGUE ET APPROBATION
+En cas de différence entre les traductions, le texte italien prévaut. Conformément aux articles 1341 et 1342 du Code civil italien, tu approuves spécifiquement les clauses 4 (aucune garantie), 5 (limitation de responsabilité), 12 (modifications) et 13 (loi et tribunal).

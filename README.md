@@ -8,6 +8,11 @@ Prima si chiamava «Il mondo al contrario».
 
 https://wolmuti.com/it/mondo-al-rovescio/
 
+**Novità 1.5.0**
+
+- Aggiunto: punteggio, con 100 punti per la casa, 50 per i pochi passi e 50 per la regola; valgono anche i mondi già completati; classifica mondiale, solo per chi vuole: si entra con un nickname o come guest, con un nome unico; menu «Score» con i primi dieci, la tua posizione e gli interruttori per i messaggi.
+- Modificato: l’app per Android usa internet, soltanto per la classifica.
+
 **Novità 1.4.2**
 
 - Aggiunto: nella versione web, voce «Torna al sito» nel menu di pausa, in tutte le lingue: i progressi si salvano prima di uscire.
@@ -22,7 +27,7 @@ https://wolmuti.com/it/mondo-al-rovescio/
 - Modificato: nuovo nome: «Wolmuti e il mondo al rovescio»; pulsanti principali con il blu di Wolmuti.
 - Risolto: i collegamenti al sito seguono la lingua scelta; la punteggiatura francese non va più a capo da sola.
 
-Leggi la licenza: [licenza/it.txt](mondo-al-rovescio/1.4.2/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](mondo-al-rovescio/1.5.0/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.5.0/SHA256SUMS.txt)
 
 ## English: Wolmuti’s Back-to-Front World
 
@@ -31,6 +36,11 @@ Every world has one absurd rule: work it out and bring Wolmuti home. Free game f
 Formerly “The upside-down world”.
 
 https://wolmuti.com/en/back-to-front-world/
+
+**What’s new 1.5.0**
+
+- Added: points: 100 for getting home, 50 for few steps and 50 for the rule; worlds you have already completed count too; world leaderboard, only if you want it: join with a nickname or as a guest with a unique name; “Score” menu with the top ten, your position and switches for the messages.
+- Changed: the Android app uses the internet, only for the leaderboard.
 
 **What’s new 1.4.2**
 
@@ -46,7 +56,7 @@ https://wolmuti.com/en/back-to-front-world/
 - Changed: new name: “Wolmuti’s Back-to-Front World”; main buttons in Wolmuti blue.
 - Fixed: links to the site follow the language you choose; French punctuation no longer wraps on its own.
 
-Read the licence: [licenza/en.txt](mondo-al-rovescio/1.4.2/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](mondo-al-rovescio/1.5.0/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](mondo-al-rovescio/1.5.0/SHA256SUMS.txt)
 
 ## Français: Wolmuti, le monde tête en bas
 
@@ -55,6 +65,11 @@ Chaque monde a une règle absurde : découvre-la et ramène Wolmuti chez lui. J
 Auparavant « Le monde à l’envers ».
 
 https://wolmuti.com/fr/monde-tete-en-bas/
+
+**Nouveautés 1.5.0**
+
+- Ajouté: des points : 100 pour la maison, 50 pour peu de pas et 50 pour la règle ; les mondes déjà terminés comptent aussi; un classement mondial, seulement pour qui le souhaite : on entre avec un pseudo ou en mode invité, avec un nom unique; un menu « Score » avec les dix premiers, ta position et les réglages des messages.
+- Modifié: l’application Android utilise internet, seulement pour le classement.
 
 **Nouveautés 1.4.2**
 
@@ -70,7 +85,7 @@ https://wolmuti.com/fr/monde-tete-en-bas/
 - Modifié: nouveau nom : « Wolmuti, le monde tête en bas »; boutons principaux au bleu de Wolmuti.
 - Corrigé: les liens vers le site suivent la langue choisie; la ponctuation française ne passe plus seule à la ligne.
 
-Lire la licence: [licenza/fr.txt](mondo-al-rovescio/1.4.2/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](mondo-al-rovescio/1.5.0/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.5.0/SHA256SUMS.txt)
 
 ## Português: Wolmuti e o mundo às avessas
 
@@ -79,6 +94,11 @@ Cada mundo tem uma regra absurda: descubra-a e leve Wolmuti para casa. Jogo grat
 Antes chamava-se «O mundo ao contrário».
 
 https://wolmuti.com/pt/mundo-as-avessas/
+
+**Novidades 1.5.0**
+
+- Adicionado: pontos: 100 pela casa, 50 por poucos passos e 50 pela regra; os mundos já concluídos também contam; classificação mundial, só para quem quiser: entra-se com uma alcunha ou como convidado, com um nome único; menu «Pontos» com os dez primeiros, a sua posição e os interruptores das mensagens.
+- Alterado: a app Android usa a internet, apenas para a classificação.
 
 **Novidades 1.4.2**
 
@@ -94,7 +114,7 @@ https://wolmuti.com/pt/mundo-as-avessas/
 - Alterado: novo nome: «Wolmuti e o mundo às avessas»; botões principais com o azul da Wolmuti.
 - Corrigido: as ligações ao site seguem a língua escolhida; a pontuação francesa já não passa sozinha para outra linha.
 
-Ler a licença: [licenza/pt.txt](mondo-al-rovescio/1.4.2/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](mondo-al-rovescio/1.5.0/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.5.0/SHA256SUMS.txt)
 
 ## Español: Wolmuti, el mundo patas arriba
 
@@ -103,6 +123,11 @@ Cada mundo tiene una regla absurda: descúbrela y lleva a Wolmuti a casa. Juego 
 Antes se llamaba «El mundo al revés».
 
 https://wolmuti.com/es/mundo-patas-arriba/
+
+**Novedades 1.5.0**
+
+- Añadido: puntos: 100 por llegar a casa, 50 por dar pocos pasos y 50 por la regla; también cuentan los mundos ya completados; clasificación mundial, solo para quien quiera: se entra con un apodo o como invitado, con un nombre único; menú «Puntos» con los diez primeros, tu posición y los interruptores de los mensajes.
+- Cambiado: la app de Android usa internet, solo para la clasificación.
 
 **Novedades 1.4.2**
 
@@ -118,7 +143,7 @@ https://wolmuti.com/es/mundo-patas-arriba/
 - Cambiado: nuevo nombre: «Wolmuti, el mundo patas arriba»; botones principales con el azul de Wolmuti.
 - Corregido: los enlaces al sitio siguen el idioma elegido; la puntuación francesa ya no pasa sola a otra línea.
 
-Leer la licencia: [licenza/es.txt](mondo-al-rovescio/1.4.2/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.4.2/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](mondo-al-rovescio/1.5.0/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](mondo-al-rovescio/1.5.0/SHA256SUMS.txt)
 
 ---
 
