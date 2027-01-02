@@ -5,7 +5,7 @@ Versione 1.0.0. Un solo servizio su wolmuti.com, una classifica separata per ogn
 ## In breve
 
 1. Copia `classifica.js` dentro la pagina del gioco, così com'è. Non ha dipendenze e va da Chrome 80 in su.
-2. Nella Content-Security-Policy della pagina aggiungi `connect-src 'self'`.
+2. Nella Content-Security-Policy aggiungi `connect-src 'self'` per la pagina sul sito. Se la stessa regola vale anche nell'APK (`file://`), scrivi `connect-src https://wolmuti.com`, che va bene in entrambi.
 3. Nell'APK aggiungi il permesso `android.permission.INTERNET`. L'origine `null` di `file://` è accettata; non si usano cookie.
 4. A fine livello chiama `Classifica.send(GIOCO, punti, livelli)` e mostra la posizione.
 
@@ -67,7 +67,7 @@ Un errore ha stato 4xx o 5xx e il campo `code` della tabella sopra.
 - **Senza rete:** non si tiene una coda. Si rimanda il totale al livello successivo o all'apertura del menu.
 - **Con i trucchi attivi** non si invia.
 - **Difficoltà:** la classifica è una sola per gioco. Se serve, pesate i punti per difficoltà prima di inviarli.
-- **Limiti:** 600 richieste e 30 nuovi giocatori all'ora per connessione.
+- **Limiti:** 3000 richieste e 200 nuovi giocatori all'ora per connessione.
 - Un nome o un punteggio si toglie in Bacheca › Impostazioni › Classifica giochi.
 
 ## Nickname
@@ -88,8 +88,8 @@ Come modello c'è `punteggio.js` di «Wolmuti e il mondo al rovescio»: contiene
 - Nome e punti si inviano solo dopo la scelta di chi gioca. Prima, aprire il menu legge soltanto la classifica.
 - Il server conserva: nome, gioco, punteggio migliore e data, livelli, giorno dell'ultimo uso, impronta del codice. Niente email, età, posizione o identificativi del telefono.
 - L'IP non si salva: una sua impronta conta le richieste per un'ora al massimo e si cancella entro il giorno dopo.
-- I dati si cancellano con `leave` oppure dopo 24 mesi senza giocare.
-- Vicino alla scelta scrivete di non usare il nome vero e, sotto i 14 anni, di chiedere a un genitore.
+- I dati si cancellano dalla classifica con `leave` oppure dopo 24 mesi senza giocare. Nelle copie di sicurezza del sito possono restare finché le copie vengono sostituite: nei testi scrivete «dalla classifica», non «da ogni copia».
+- Vicino alla scelta scrivete di non usare il nome vero e, sotto i 16 anni, di chiedere prima a un genitore. Il GDPR (articolo 8) lascia ai Paesi un'età fra 13 e 16 anni: 16 va bene per tutti.
 - **Labirinto stregato, dai 7 anni:** non offrite un nickname libero. Meglio il guest o un nome composto da un elenco vostro, per esempio «Gatto blu 27», inviato con `join`.
 - I testi dell'informativa in cinque lingue sono in `privacy-classifica.json`.
 - L'informativa del sito ha un paragrafo «Classifica dei giochi» che vale per tutti. Ogni gioco corregge il proprio paragrafo e i testi che oggi dicono «non raccoglie dati» o «non usa internet», licenza compresa, e su Google Play la sezione «Sicurezza dei dati» prima di inviare una versione con la classifica.
