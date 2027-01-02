@@ -1,0 +1,48 @@
+WOLMUTI ATTACK
+Licença de utilização
+Versão das condições: 1 – janeiro de 2027
+© 2027 Fly System di Toto Alex – wolmuti
+
+Ao jogar no navegador, ou ao instalar ou abrir a app (o «Software»), aceita estas condições. Se não as aceitar, não utilize o Software.
+
+1. TITULAR
+O Software é desenvolvido e distribuído com o nome wolmuti por Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Itália, n.º de IVA IT04244390284 («wolmuti», «nós»). Contacto: support@wolmuti.com – site: wolmuti.com.
+
+2. LICENÇA GRATUITA
+A wolmuti concede-lhe uma licença gratuita, não exclusiva e não transmissível para instalar e utilizar o Software. Não pode vendê-lo, alugá-lo ou distribuí-lo como produto seu, nem retirar as referências à wolmuti. Todos os direitos não concedidos expressamente continuam a pertencer à wolmuti.
+
+3. SEM COMPRAS E SEM PUBLICIDADE
+O jogo é gratuito e é uma versão de teste: hoje contém vinte níveis e cinco bónus. Não contém compras, publicidade nem subscrições.
+
+4. SEM GARANTIA
+O Software é fornecido gratuitamente «tal como está». Nos limites permitidos pela lei, a wolmuti não garante que funcione sem erros ou interrupções, em todos os dispositivos e navegadores, nem que o progresso guardado não se perca.
+
+5. LIMITAÇÃO DE RESPONSABILIDADE
+Nos limites permitidos pela lei, a wolmuti não responde por danos resultantes da utilização ou da impossibilidade de utilizar o Software. Ficam ressalvados o dolo, a culpa grave, qualquer outra responsabilidade que a lei não permita excluir e os direitos dos consumidores.
+
+6. UTILIZAÇÃO CORRETA
+Utilize o Software no respeito pela lei. Não o modifique para prejudicar outras pessoas ou para distribuir programas nocivos.
+
+7. OS SEUS DADOS
+Jogos, recordes e definições ficam no seu dispositivo. Se escolher entrar na classificação mundial, o nome, os pontos e o número de níveis concluídos vão para wolmuti.com, e todos veem o nome e os pontos. Pode sair a partir do jogo: nome e pontos saem logo da classificação. Se tem menos de 16 anos, peça primeiro a um dos seus pais. O código para recomeçar contém apenas o nível e o farol alcançados.
+
+8. ONDE DESCARREGAR
+Descarregue o Software apenas de wolmuti.com, dos espaços oficiais da wolmuti ou das lojas de aplicações onde o publicamos. A wolmuti não responde por cópias obtidas noutros locais ou modificadas por terceiros. Junto dos ficheiros encontra a respetiva impressão digital SHA-256. A app para Android é assinada pela wolmuti com uma chave própria: se a descarregar de wolmuti.com, o Android pode mostrar um aviso porque não vem de uma loja de aplicações.
+
+9. COMUNICAÇÃO DE ERROS
+Para comunicar um problema, escreva para support@wolmuti.com. Utilizamos o que nos escreve para responder e corrigir o jogo.
+
+10. COMPONENTES DE TERCEIROS
+O Software inclui os tipos de letra Montserrat (© 2024 The Montserrat.Git Project Authors) e Inter (© 2020 The Inter Project Authors), com licença SIL Open Font License 1.1, e three.js (© 2010-2025 three.js authors), com licença MIT. Estas licenças mantêm-se válidas para esses componentes. Os textos estão no jogo e junto dos ficheiros.
+
+11. INTELIGÊNCIA ARTIFICIAL
+O jogo foi imaginado por nós e realizado com a ajuda da inteligência artificial: código, desenhos, textos e música. No jogo não existe uma inteligência artificial com a qual se fale.
+
+12. ALTERAÇÕES E ATUALIZAÇÕES
+A wolmuti pode atualizar, suspender ou interromper o Software e atualizar estas condições. As novas condições valem a partir da versão que as contém. O Software é gratuito: a wolmuti não é obrigada a prestar assistência ou atualizações.
+
+13. LEI APLICÁVEL E FORO
+Estas condições regem-se pela lei italiana. Para qualquer litígio é competente o foro de Pádua. Se for consumidor, é competente o foro do seu local de residência ou domicílio. Se uma cláusula não for válida, as outras mantêm-se válidas.
+
+14. LÍNGUA E APROVAÇÃO
+Em caso de diferenças entre as traduções, prevalece o texto italiano. Nos termos dos artigos 1341 e 1342 do Código Civil italiano, aprova especificamente as cláusulas 4 (sem garantia), 5 (limitação de responsabilidade), 12 (alterações) e 13 (lei e foro).
