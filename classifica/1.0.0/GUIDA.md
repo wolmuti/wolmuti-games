@@ -11,6 +11,10 @@ Versione 1.0.0. Un solo servizio su wolmuti.com, una classifica separata per ogn
 
 Codici dei giochi: `rovescio`, `attack`, `labirinto`.
 
+## Chi è il giocatore
+
+Il servizio riconosce chi gioca da un codice casuale di 20 caratteri, non dal nome. Lo crea il server con `join` e lo dà una volta sola; la libreria lo conserva in `localStorage`, chiave `wolmuti-player`, come `{ code, nick }`. Serve per non creare doppioni, cambiare nome e cancellare i dati. I giochi non lo inventano, e anche il nome guest lo crea il server. Chi aveva già un nome nel gioco lo passa a `join`; se viene rifiutato, entra come guest.
+
 ## Uso dal gioco
 
 ```js
@@ -58,8 +62,8 @@ Un errore ha stato 4xx o 5xx e il campo `code` della tabella sopra.
 
 ## Regole
 
-- **Punteggio:** numero intero, totale migliore di chi gioca, non la singola partita. Il servizio conserva il più alto: inviarlo due volte non crea doppioni. `level` è il numero di livelli completati, da 1 a 99999.
-- **Punti massimi per livello:** `rovescio` 200, `attack` e `labirinto` 1.000.000, da restringere: comunicate il massimo vero. Oltre si riceve `score`.
+- **Punteggio:** numero intero, totale migliore di chi gioca, non la singola partita. Il servizio conserva il più alto: inviarlo due volte non crea doppioni. `level` è il numero di livelli completati o il più lontano raggiunto, da 1 a 99999.
+- **Punti massimi per livello:** `rovescio` 200, `labirinto` 1.000, `attack` 1.000.000, da restringere: comunicate il massimo vero. Oltre si riceve `score`.
 - **Senza rete:** non si tiene una coda. Si rimanda il totale al livello successivo o all'apertura del menu.
 - **Con i trucchi attivi** non si invia.
 - **Difficoltà:** la classifica è una sola per gioco. Se serve, pesate i punti per difficoltà prima di inviarli.
@@ -87,4 +91,5 @@ Come modello c'è `punteggio.js` di «Wolmuti e il mondo al rovescio»: contiene
 - I dati si cancellano con `leave` oppure dopo 24 mesi senza giocare.
 - Vicino alla scelta scrivete di non usare il nome vero e, sotto i 14 anni, di chiedere a un genitore.
 - **Labirinto stregato, dai 7 anni:** non offrite un nickname libero. Meglio il guest o un nome composto da un elenco vostro, per esempio «Gatto blu 27», inviato con `join`.
+- I testi dell'informativa in cinque lingue sono in `privacy-classifica.json`.
 - L'informativa del sito ha un paragrafo «Classifica dei giochi» che vale per tutti. Ogni gioco corregge il proprio paragrafo e i testi che oggi dicono «non raccoglie dati» o «non usa internet», licenza compresa, e su Google Play la sezione «Sicurezza dei dati» prima di inviare una versione con la classifica.
