@@ -1,0 +1,48 @@
+WOLMUTI ATTACK
+Licencia de uso
+Versión de las condiciones: 1 – enero de 2027
+© 2027 Fly System di Toto Alex – wolmuti
+
+Al jugar en el navegador, o al instalar o abrir la app (el «Software»), aceptas estas condiciones. Si no las aceptas, no uses el Software.
+
+1. TITULAR
+El Software está desarrollado y distribuido con el nombre wolmuti por Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Italia, NIF-IVA IT04244390284 («wolmuti», «nosotros»). Contacto: support@wolmuti.com – sitio: wolmuti.com.
+
+2. LICENCIA GRATUITA
+wolmuti te concede una licencia gratuita, no exclusiva y no transferible para instalar y usar el Software. No puedes venderlo, alquilarlo o distribuirlo como producto tuyo, ni quitar las referencias a wolmuti. Todos los derechos no concedidos expresamente siguen siendo de wolmuti.
+
+3. SIN COMPRAS Y SIN PUBLICIDAD
+El juego es gratuito y es una versión de prueba: hoy contiene veinte niveles y cinco bonus. No contiene compras, publicidad ni suscripciones.
+
+4. SIN GARANTÍA
+El Software se ofrece gratuitamente «tal cual». Dentro de los límites permitidos por la ley, wolmuti no garantiza que funcione sin errores o interrupciones, en todos los dispositivos y navegadores, ni que el progreso guardado no se pierda.
+
+5. LIMITACIÓN DE RESPONSABILIDAD
+Dentro de los límites permitidos por la ley, wolmuti no responde de los daños derivados del uso o de la imposibilidad de usar el Software. Quedan a salvo el dolo, la culpa grave, cualquier otra responsabilidad que la ley no permita excluir y los derechos de los consumidores.
+
+6. USO CORRECTO
+Usa el Software respetando la ley. No lo modifiques para perjudicar a otras personas o para distribuir programas dañinos.
+
+7. TUS DATOS
+Partidas, récords y ajustes se quedan en tu dispositivo. El juego no recoge ni envía datos. El código para seguir contiene solo el nivel y el faro alcanzados.
+
+8. DÓNDE DESCARGARLO
+Descarga el Software solo desde wolmuti.com, desde los espacios oficiales de wolmuti o desde las tiendas de aplicaciones donde lo publicamos. wolmuti no responde de copias obtenidas en otros lugares o modificadas por otros. Junto a los archivos está su huella SHA-256. La app para Android está firmada por wolmuti con una clave propia: si la descargas de wolmuti.com, Android puede mostrar un aviso porque no viene de una tienda de aplicaciones.
+
+9. AVISOS DE ERRORES
+Para informar de un problema escribe a support@wolmuti.com. Usamos lo que nos escribes para responder y corregir el juego.
+
+10. COMPONENTES DE TERCEROS
+El Software incluye los tipos de letra Montserrat (© 2024 The Montserrat.Git Project Authors) e Inter (© 2020 The Inter Project Authors), con licencia SIL Open Font License 1.1, y three.js (© 2010-2025 three.js authors), con licencia MIT. Estas licencias siguen siendo válidas para esos componentes. Los textos están en el juego y junto a los archivos.
+
+11. INTELIGENCIA ARTIFICIAL
+El juego está imaginado por nosotros y realizado con la ayuda de la inteligencia artificial: código, dibujos, textos y música. En el juego no hay una inteligencia artificial con la que se hable.
+
+12. CAMBIOS Y ACTUALIZACIONES
+wolmuti puede actualizar, suspender o interrumpir el Software y actualizar estas condiciones. Las nuevas condiciones valen desde la versión que las contiene. El Software es gratuito: wolmuti no está obligada a ofrecer asistencia ni actualizaciones.
+
+13. LEY APLICABLE Y JURISDICCIÓN
+Estas condiciones se rigen por la ley italiana. Para cualquier controversia es competente el tribunal de Padua. Si eres consumidor, es competente el tribunal de tu lugar de residencia o domicilio. Si una cláusula no es válida, las demás siguen siendo válidas.
+
+14. IDIOMA Y APROBACIÓN
+En caso de diferencias entre las traducciones prevalece el texto italiano. De acuerdo con los artículos 1341 y 1342 del Código Civil italiano, apruebas específicamente las cláusulas 4 (sin garantía), 5 (limitación de responsabilidad), 12 (cambios) y 13 (ley y jurisdicción).

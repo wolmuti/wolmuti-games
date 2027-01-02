@@ -132,6 +132,11 @@ Un mondo di pianeti si è fermato sotto la ruggine. Corri, salta, spara e rimett
 
 https://wolmuti.com/it/wolmuti-attack/
 
+**Novità 0.3.0**
+
+- Menu «Punteggi»: il tuo totale, un nome a scelta oppure ospite, e il livello da migliorare.
+- Il gioco ti dice quando batti il tuo record e quanti punti ti mancano. Puoi spegnere i messaggi in «Punteggi».
+
 **Novità 0.2.2**
 
 - Aggiunto: Nel browser, nel menu e nella pausa, c’è «Torna al sito»: riporta a wolmuti.com e la posizione resta salvata.
@@ -167,13 +172,18 @@ https://wolmuti.com/it/wolmuti-attack/
 
 - Aggiunto: Prima versione pubblica: un livello in tre zone, con Ruggine alla fine; La cometa che cattura i colpi nemici e la fionda delle lune; Grafica 3D o 2D a scelta, scene animate che si possono saltare e comandi speciali da scoprire; Tre gradi di difficoltà, due scorciatoie e il Saltamolla da guidare; Si riparte dall’ultimo faro raggiunto, anche su un altro dispositivo con un codice; Cinque lingue, tastiera, controller e comandi al tocco.
 
-Leggi la licenza: [licenza/it.txt](wolmuti-attack/0.2.2/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.2.2/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](wolmuti-attack/0.3.0/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.3.0/SHA256SUMS.txt)
 
 ## English: Wolmuti Attack
 
 A world of planets has ground to a halt under the rust. Run, jump, shoot and get it moving again. Free test version for browsers and Android.
 
 https://wolmuti.com/en/wolmuti-attack-game/
+
+**What’s new 0.3.0**
+
+- “Scores” menu: your total, a name of your choice or guest, and the level to improve.
+- The game tells you when you beat your record and how many points you are short. You can turn the messages off in “Scores”.
 
 **What’s new 0.2.2**
 
@@ -210,13 +220,18 @@ https://wolmuti.com/en/wolmuti-attack-game/
 
 - Added: First public version: one level in three zones, with Rust at the end; The comet that catches enemy shots and the slingshot around the moons; 3D or 2D graphics, animated scenes you can skip and special commands to discover; Three difficulty settings, two shortcuts and the Springwalker to drive; Restart from the last beacon you reached, even on another device with a code; Five languages, keyboard, controller and touch controls.
 
-Read the licence: [licenza/en.txt](wolmuti-attack/0.2.2/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-attack/0.2.2/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](wolmuti-attack/0.3.0/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-attack/0.3.0/SHA256SUMS.txt)
 
 ## Français: Wolmuti Attack
 
 Un monde de planètes s’est arrêté sous la rouille. Cours, saute, tire et remets-le en mouvement. Version d’essai gratuite, web et Android.
 
 https://wolmuti.com/fr/wolmuti-attack-jeu/
+
+**Nouveautés 0.3.0**
+
+- Menu « Scores » : ton total, un nom au choix ou invité, et le niveau à améliorer.
+- Le jeu te dit quand tu bats ton record et combien de points il te manque. Tu peux couper les messages dans « Scores ».
 
 **Nouveautés 0.2.2**
 
@@ -253,13 +268,18 @@ https://wolmuti.com/fr/wolmuti-attack-jeu/
 
 - Ajouté: Première version publique : un niveau en trois zones, avec Rouille à la fin; La comète qui attrape les tirs ennemis et la fronde des lunes; Graphismes 3D ou 2D au choix, scènes animées que tu peux passer et commandes spéciales à découvrir; Trois niveaux de difficulté, deux raccourcis et le Sauteressort à piloter; On repart du dernier phare atteint, même sur un autre appareil grâce à un code; Cinq langues, clavier, manette et commandes tactiles.
 
-Lire la licence: [licenza/fr.txt](wolmuti-attack/0.2.2/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.2.2/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](wolmuti-attack/0.3.0/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.3.0/SHA256SUMS.txt)
 
 ## Português: Wolmuti Attack
 
 Um mundo de planetas parou debaixo da ferrugem. Corre, salta, dispara e volta a pô-lo em movimento. Versão de teste gratuita, web e Android.
 
 https://wolmuti.com/pt/wolmuti-attack-jogo/
+
+**Novidades 0.3.0**
+
+- Menu «Pontuações»: o teu total, um nome à escolha ou convidado, e o nível a melhorar.
+- O jogo avisa-te quando bates o teu recorde e quantos pontos te faltam. Podes desligar as mensagens em «Pontuações».
 
 **Novidades 0.2.2**
 
@@ -296,13 +316,18 @@ https://wolmuti.com/pt/wolmuti-attack-jogo/
 
 - Adicionado: Primeira versão pública: um nível em três zonas, com Ferrugem no fim; O cometa que apanha os disparos inimigos e a fisga das luas; Gráficos 3D ou 2D à escolha, cenas animadas que podes saltar e comandos especiais para descobrir; Três graus de dificuldade, dois atalhos e o Saltamola para conduzir; Recomeça-se do último farol alcançado, mesmo noutro dispositivo, com um código; Cinco línguas, teclado, comando e controlos tácteis.
 
-Ler a licença: [licenza/pt.txt](wolmuti-attack/0.2.2/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.2.2/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](wolmuti-attack/0.3.0/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.3.0/SHA256SUMS.txt)
 
 ## Español: Wolmuti Attack
 
 Un mundo de planetas se ha parado bajo el óxido. Corre, salta, dispara y ponlo otra vez en marcha. Versión de prueba gratuita, web y Android.
 
 https://wolmuti.com/es/wolmuti-attack-juego/
+
+**Novedades 0.3.0**
+
+- Menú «Puntuaciones»: tu total, un nombre a tu gusto o invitado, y el nivel que mejorar.
+- El juego te dice cuándo bates tu récord y cuántos puntos te faltan. Puedes apagar los mensajes en «Puntuaciones».
 
 **Novedades 0.2.2**
 
@@ -339,7 +364,7 @@ https://wolmuti.com/es/wolmuti-attack-juego/
 
 - Añadido: Primera versión pública: un nivel en tres zonas, con Óxido al final; El cometa que atrapa los disparos enemigos y el tirachinas de las lunas; Gráficos 3D o 2D a elegir, escenas animadas que puedes saltar y comandos especiales por descubrir; Tres grados de dificultad, dos atajos y el Saltamuelle para conducir; Se sigue desde el último faro alcanzado, también en otro dispositivo con un código; Cinco idiomas, teclado, mando y controles táctiles.
 
-Leer la licencia: [licenza/es.txt](wolmuti-attack/0.2.2/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.2.2/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](wolmuti-attack/0.3.0/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-attack/0.3.0/SHA256SUMS.txt)
 
 # Wolmuti gioca con i colori
 
