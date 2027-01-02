@@ -449,6 +449,10 @@ Disegni bianchi da colorare con matite, pastelli e pennarelli, mentre Wolmuti ra
 
 https://wolmuti.com/it/wolmuti-gioca-con-i-colori/
 
+**Novità 0.1.7**
+
+- Corretto: Il doppio tocco non ingrandisce più lo schermo su iPad, tablet e telefoni.
+
 **Novità 0.1.6**
 
 - Aggiunto: Il pulsante «Torna al sito» ti riporta alla home page di wolmuti.com. Il disegno si salva prima di uscire.
@@ -458,13 +462,17 @@ https://wolmuti.com/it/wolmuti-gioca-con-i-colori/
 - Aggiunto: App per Android: funziona senza internet e salva i disegni fra le foto.
 - Aggiunto: Wolmuti ha una voce nuova, più naturale e allegra, in tutte e cinque le lingue.
 
-Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.6/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.6/SHA256SUMS.txt)
+Leggi la licenza: [licenza/it.txt](wolmuti-gioca-con-i-colori/0.1.7/licenza/it.txt) · Impronte SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.7/SHA256SUMS.txt)
 
 ## English: Wolmuti Plays with Colours
 
 White pictures to colour with pencils, crayons and markers while Wolmuti tells his stories. Free game for ages 3 and up, in the browser.
 
 https://wolmuti.com/en/wolmuti-plays-with-colours/
+
+**What’s new 0.1.7**
+
+- Fixed: A double tap no longer zooms the screen on iPads, tablets and phones.
 
 **What’s new 0.1.6**
 
@@ -475,13 +483,17 @@ https://wolmuti.com/en/wolmuti-plays-with-colours/
 - Added: Android app: it works offline and saves pictures to your photos.
 - Added: Wolmuti has a new voice, more natural and cheerful, in all five languages.
 
-Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.6/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.6/SHA256SUMS.txt)
+Read the licence: [licenza/en.txt](wolmuti-gioca-con-i-colori/0.1.7/licenza/en.txt) · SHA-256 checksums: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.7/SHA256SUMS.txt)
 
 ## Français: Wolmuti joue avec les couleurs
 
 Des dessins blancs à colorier aux crayons et aux feutres pendant que Wolmuti raconte ses histoires. Jeu gratuit dès 3 ans, dans le navigateur.
 
 https://wolmuti.com/fr/wolmuti-joue-avec-les-couleurs/
+
+**Nouveautés 0.1.7**
+
+- Corrigé : Toucher deux fois n’agrandit plus l’écran sur iPad, tablette et téléphone.
 
 **Nouveautés 0.1.6**
 
@@ -492,13 +504,17 @@ https://wolmuti.com/fr/wolmuti-joue-avec-les-couleurs/
 - Ajouté : Application Android : elle fonctionne sans internet et enregistre les dessins dans les photos.
 - Ajouté: Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.
 
-Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.6/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.6/SHA256SUMS.txt)
+Lire la licence: [licenza/fr.txt](wolmuti-gioca-con-i-colori/0.1.7/licenza/fr.txt) · Empreintes SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.7/SHA256SUMS.txt)
 
 ## Português: Wolmuti brinca com as cores
 
 Desenhos brancos para colorir com lápis e marcadores enquanto o Wolmuti conta as suas histórias. Jogo gratuito a partir dos 3 anos, no navegador.
 
 https://wolmuti.com/pt/wolmuti-brinca-com-as-cores/
+
+**Novidades 0.1.7**
+
+- Corrigido: Tocar duas vezes já não amplia o ecrã no iPad, no tablet e no telemóvel.
 
 **Novidades 0.1.6**
 
@@ -509,13 +525,17 @@ https://wolmuti.com/pt/wolmuti-brinca-com-as-cores/
 - Adicionado: App para Android: funciona sem internet e guarda os desenhos nas fotografias.
 - Adicionado: O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.
 
-Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.6/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.6/SHA256SUMS.txt)
+Ler a licença: [licenza/pt.txt](wolmuti-gioca-con-i-colori/0.1.7/licenza/pt.txt) · Impressões digitais SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.7/SHA256SUMS.txt)
 
 ## Español: Wolmuti juega con los colores
 
 Dibujos blancos para colorear con lápices y rotuladores mientras Wolmuti cuenta sus historias. Juego gratuito a partir de 3 años, en el navegador.
 
 https://wolmuti.com/es/wolmuti-juega-con-los-colores/
+
+**Novedades 0.1.7**
+
+- Corregido: Tocar dos veces ya no amplía la pantalla en iPad, tabletas y móviles.
 
 **Novedades 0.1.6**
 
@@ -526,7 +546,7 @@ https://wolmuti.com/es/wolmuti-juega-con-los-colores/
 - Añadido: App para Android: funciona sin internet y guarda los dibujos en las fotos.
 - Añadido: Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.
 
-Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.6/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.6/SHA256SUMS.txt)
+Leer la licencia: [licenza/es.txt](wolmuti-gioca-con-i-colori/0.1.7/licenza/es.txt) · Huellas SHA-256: [SHA256SUMS.txt](wolmuti-gioca-con-i-colori/0.1.7/SHA256SUMS.txt)
 
 ---
 

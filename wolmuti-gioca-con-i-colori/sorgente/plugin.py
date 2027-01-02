@@ -1,7 +1,7 @@
 """Crea il plugin WordPress del gioco, con la stessa struttura di quello di Wolmuti Attack (passare la cartella del plugin di riferimento)."""
 import json,pathlib,re,shutil,sys,zipfile,hashlib
 from PIL import Image
-D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V=P='0.1.6';A='0.1.3';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
+D=pathlib.Path(__file__).parent;RIF=pathlib.Path(sys.argv[1]);V=P='0.1.7';A='0.1.3';N='wolmuti-gioca-con-i-colori';O=D/'plugin'/N
 shutil.rmtree(D/'plugin',ignore_errors=True);(O/'schermate').mkdir(parents=True);(O/'licenza').mkdir()
 T=json.loads((RIF/'testi.json').read_text());G={l:json.loads((D/f'src/lang/{l}.json').read_text()) for l in T}
 X={
@@ -59,7 +59,8 @@ COME=dict(it='Dopo il download apri il file: Android ti chiede di consentire l�
 APPNEWS=dict(it='App per Android: funziona senza internet e salva i disegni fra le foto.',en='Android app: it works offline and saves pictures to your photos.',fr='Application Android : elle fonctionne sans internet et enregistre les dessins dans les photos.',pt='App para Android: funciona sem internet e guarda os desenhos nas fotografias.',es='App para Android: funciona sin internet y guarda los dibujos en las fotos.')
 # Versioni dopo la prima: versione, giorno, che cosa c'è di nuovo in ogni lingua
 VOCENEWS={'it': 'Wolmuti ha una voce nuova, più naturale e allegra, in tutte e cinque le lingue.', 'en': 'Wolmuti has a new voice, more natural and cheerful, in all five languages.', 'fr': 'Wolmuti a une nouvelle voix, plus naturelle et joyeuse, dans les cinq langues.', 'pt': 'O Wolmuti tem uma voz nova, mais natural e alegre, nas cinco línguas.', 'es': 'Wolmuti tiene una voz nueva, más natural y alegre, en los cinco idiomas.'}
-DOPO=[(V,dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027')),('0.1.3',dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027'))]
+SITONEWS={'it': 'Il pulsante «Torna al sito» ti riporta alla home page di wolmuti.com. Il disegno si salva prima di uscire.', 'en': 'The “Back to the website” button takes you to the wolmuti.com home page. Your picture is saved before you leave.', 'fr': 'Le bouton « Retour au site » te ramène à la page d’accueil de wolmuti.com. Ton dessin est enregistré avant de sortir.', 'pt': 'O botão «Voltar ao site» leva-te à página inicial de wolmuti.com. O desenho guarda-se antes de saíres.', 'es': 'El botón «Volver al sitio» te lleva a la página de inicio de wolmuti.com. El dibujo se guarda antes de salir.'}
+DOPO=[(V,dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027')),('0.1.6',dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027')),('0.1.3',dict(it='2 gennaio 2027',en='2 January 2027',fr='2 janvier 2027',pt='2 de janeiro de 2027',es='2 de enero de 2027'))]
 COMP='''VOCI / VOICES
 Italiano: voce «Luna» (Natural, Measured and Confident), modello Eleven v4, di ElevenLabs Inc. (https://elevenlabs.io). Audio creato con un abbonamento a pagamento, secondo le condizioni di ElevenLabs.
 English, français, português, español: Supertonic 3, Supertone Inc. (https://huggingface.co/Supertone/supertonic-3), modello con licenza OpenRAIL-M, codice MIT. Nel gioco c'è solo l'audio, non il modello.
@@ -72,7 +73,7 @@ out={}
 for l,x in X.items():
     a=T[l];assert len(x['desc'])<160,(l,len(x['desc']));e=lambda s:re.sub(r' ([?!:;])','\u00a0\\1',s) if l=='fr' else s
     c=a['cards'];c[0][0]=dict(it='Che cosa c’è nel gioco',en='What’s in the game',fr='Ce qu’il y a dans le jeu',pt='O que há no jogo',es='Qué hay en el juego')[l];cards=[[c[i][0],e(x[f'c{i}'])] for i in range(4)]+[c[4]]
-    out[l]={k:a[k] for k in KEEP}|dict(date=DOPO[0][1][l],title=G[l]['title'],slug=x['slug'],desc=x['desc'],intro=e(x['intro']),cards=cards,pctext=e(x['pct']),how=e(COME[l]),alts=x['alts'],manual=G[l]['man']+[x['voice'],a['manual'][-1]],news=[[v,g[l],[e(G[l]['news'])] if v==V else [e(APPNEWS[l]),e(VOCENEWS[l])],[],[]] for v,g in DOPO]+[['0.1.0',a['date'],[e(n) for n in x['news']],[],[]]])
+    out[l]={k:a[k] for k in KEEP}|dict(date=DOPO[0][1][l],title=G[l]['title'],slug=x['slug'],desc=x['desc'],intro=e(x['intro']),cards=cards,pctext=e(x['pct']),how=e(COME[l]),alts=x['alts'],manual=G[l]['man']+[x['voice'],a['manual'][-1]],news=[[v,g[l],[e(G[l]['news'])] if v==V else [e(SITONEWS[l])] if v=='0.1.6' else [e(APPNEWS[l]),e(VOCENEWS[l])],[],[]] for v,g in DOPO]+[['0.1.0',a['date'],[e(n) for n in x['news']],[],[]]])
 assert len({tuple(sorted(v)) for v in out.values()})==1
 assert not re.search(r'\bb[eê]ta\b',json.dumps(out,ensure_ascii=False),re.I)
 (O/'testi.json').write_text(json.dumps(out,ensure_ascii=False,indent=1))
@@ -92,6 +93,9 @@ r("img-src 'self' data:;","connect-src 'self'; img-src 'self' data: blob:;")
 r("'</head>'  ","'<meta name=\"voci\" content=\"voci/\">' => '<meta name=\"voci\" content=\"' . esc_url( plugins_url( 'voci/', __FILE__ ) ) . '\">',\n\t\t\t\t'</head>'  ",1)
 p=re.sub(r"Il gioco \"Wolmuti Attack\".*?I testi","Il gioco da colorare \"Wolmuti gioca con i colori\" in italiano, inglese, francese, portoghese e spagnolo: la pagina di presentazione e il gioco a schermo intero. I testi",p)
 p=p.replace('WOLMUTI_ATK','WOLMUTI_COL').replace('wolmuti_atk','wolmuti_col').replace('wolmuti_attack','wolmuti_colori').replace('wolmuti-attack',N).replace('Wolmuti Attack','Wolmuti gioca con i colori').replace('0.1.0-beta.7',V)
+# il server aggiunge 2 giorni di memoria se manca Expires: la pagina del gioco va sempre ricontrollata, così una correzione arriva subito
+k="header( 'Content-Type: text/html; charset=UTF-8' );\n\t\theader( 'Cache-Control: public, max-age=300' );";assert p.count(k)==1,p.count(k)
+p=p.replace(k,"header( 'Content-Type: text/html; charset=UTF-8' );\n\t\theader( 'Cache-Control: no-cache' );\n\t\theader( 'Expires: Thu, 01 Jan 1970 00:00:00 GMT' );")
 p,quanti=re.subn(r' <span class="wd-beta"[^>]*>BETA</span>','',p) # niente scritta BETA nei giochi (Alex, 2027-01-02)
 assert quanti==1 and 'BETA' not in p
 # l'app Android ha il suo numero (A): la pagina può cambiare senza rifarla

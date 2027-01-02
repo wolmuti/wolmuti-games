@@ -1,5 +1,5 @@
 // ---------- Impostazioni e testi ----------
-const $ = id => document.getElementById(id), VERSION = '0.1.6', N = 1000;
+const $ = id => document.getElementById(id), VERSION = '0.1.7', N = 1000;
 const KEY = 'wolmuti-colori';
 const S = { lang: '', music: true, voice: true, sounds: true, inside: true, color: 0, tool: 'crayon', size: 1, stamp: 'star', theme: 'animals' };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { /* senza memoria si gioca lo stesso */ }
@@ -356,7 +356,27 @@ const hot = window.claude && window.claude.hot; if (hot && hot.snapshot) hot.sna
 function start(d) { texts(); if (d && d.screen === 'play' && ART[d.pic] !== undefined) open(d.pic, true); else if (d && d.screen === 'pick') goPick(); else goHome(); requestAnimationFrame(frame); }
 window.__game = { S, get undo() { return undo.length; }, get loading() { return loading; }, get talking() { return talking; }, get heard() { return !!heard; }, get tale() { return tale; }, get audio() { return AC && { state: AC.state, beat }; }, zone, labels: () => labels };
 if (hot && hot.ready) hot.ready(start); else start(hot && hot.data);
-// Doppio tocco: oltre a touch-action (style.css), il secondo tocco ravvicinato non arriva al browser come ingrandimento.
-let tapT = 0;
-document.addEventListener('touchend', e => { const now = e.timeStamp, fast = now - tapT < 350; tapT = now; if (fast && e.cancelable && !e.touches.length && !e.target.closest('button,a,select,input,label,summary,#shot')) e.preventDefault(); }, { passive: false });
+// Doppio tocco (policy 39). Su un iPad vero touch-action non basta: Safari lo legge dai livelli grafici e lo dimentica quando il dito si alza.
+// Sul foglio c'è pinch-zoom, che in Safari ferma lo scorrimento ma non il doppio tocco.
+// Perciò ogni tocco fermo viene tolto al browser, pulsanti compresi, e il clic lo fa il gioco. Trascinare, scorrere e ingrandire con due dita restano al browser.
+const taps = new Map(); let scrollT = -1e9;
+document.addEventListener('scroll', () => { scrollT = performance.now(); }, { capture: true, passive: true });
+document.addEventListener('touchstart', e => {
+  const now = performance.now(); if (e.touches.length === e.changedTouches.length) taps.clear();
+  for (const q of e.changedTouches) taps.set(q.identifier, { t: now, x: q.clientX, y: q.clientY, moved: now - scrollT < 80, paper: paper.contains(q.target) });
+}, { capture: true, passive: true });
+document.addEventListener('touchmove', e => { for (const q of e.changedTouches) { const k = taps.get(q.identifier); if (k && Math.hypot(q.clientX - k.x, q.clientY - k.y) > 12) k.moved = true; } }, { capture: true, passive: true });
+paper.addEventListener('touchmove', e => { if (e.touches.length === 1 && e.cancelable) e.preventDefault(); }, { passive: false }); // con un dito si colora: il browser non deve farne un gesto suo
+document.addEventListener('touchcancel', e => { for (const q of e.changedTouches) taps.delete(q.identifier); }, { capture: true, passive: true });
+document.addEventListener('touchend', e => {
+  for (const q of e.changedTouches) {
+    const k = taps.get(q.identifier); taps.delete(q.identifier); if (!k || !e.cancelable) continue;
+    if (k.moved) { if (k.paper) e.preventDefault(); continue; } // anche due trattini veloci sul foglio sembrano un doppio tocco
+    const el = q.target.nodeType === 1 ? q.target : q.target.parentElement; if (!el || el.closest('select,input,label,#shot')) continue; // scelte del telefono e «tieni premuto» per salvare
+    if (performance.now() - k.t > 500 && el.closest('a')) continue; // tenere premuto un collegamento apre il suo menu
+    e.preventDefault(); if (!el.isConnected || paper.contains(el) || e.changedTouches.length > 1) continue;
+    if ([...taps.values()].some(o => Math.abs(o.t - k.t) < 300)) { for (const o of taps.values()) o.moved = true; continue; } // due dita insieme non sono un clic; una mano già appoggiata non disturba
+    el.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, composed: true, view: window, detail: 1, clientX: q.clientX, clientY: q.clientY }));
+  }
+}, { capture: true, passive: false });
 document.addEventListener('dblclick', e => e.preventDefault());

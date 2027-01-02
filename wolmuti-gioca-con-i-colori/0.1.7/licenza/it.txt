@@ -1,0 +1,48 @@
+WOLMUTI GIOCA CON I COLORI
+Licenza d’uso
+Versione delle condizioni: 1 – gennaio 2027
+© 2027 Fly System di Toto Alex – wolmuti
+
+Giocando nel browser oppure installando o avviando l’app (il «Software») accetti queste condizioni. Se non le accetti, non usare il Software.
+
+1. TITOLARE
+Il Software è sviluppato e distribuito con il nome wolmuti da Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Italia, P.IVA IT04244390284 («wolmuti», «noi»). Contatti: support@wolmuti.com – sito: wolmuti.com.
+
+2. LICENZA GRATUITA
+wolmuti ti concede una licenza gratuita, non esclusiva e non trasferibile per installare e usare il Software. Non puoi venderlo, noleggiarlo o distribuirlo come prodotto tuo, né togliere i riferimenti a wolmuti. Tutti i diritti non concessi espressamente restano di wolmuti.
+
+3. NESSUN ACQUISTO E NESSUNA PUBBLICITÀ
+Il gioco è gratuito ed è una versione di prova. Non contiene acquisti, pubblicità o abbonamenti.
+
+4. NESSUNA GARANZIA
+Il Software è fornito gratuitamente «così com’è». Nei limiti consentiti dalla legge, wolmuti non garantisce che funzioni senza errori o interruzioni, su ogni dispositivo e browser, o che i progressi salvati non vadano persi.
+
+5. LIMITAZIONE DI RESPONSABILITÀ
+Nei limiti consentiti dalla legge, wolmuti non risponde dei danni derivanti dall’uso o dal mancato uso del Software. Restano salvi il dolo, la colpa grave, ogni altra responsabilità che la legge non permette di escludere e i diritti riconosciuti ai consumatori.
+
+6. USO CORRETTO
+Usa il Software nel rispetto della legge. Non modificarlo per danneggiare altre persone o per distribuire programmi dannosi.
+
+7. I TUOI DATI
+Disegni e impostazioni restano sul tuo dispositivo. Il gioco non raccoglie e non invia dati. La voce che legge le storie è quella del dispositivo.
+
+8. DA DOVE SCARICARLO
+Scarica il Software solo da wolmuti.com, dagli spazi ufficiali di wolmuti o dai negozi di app in cui lo pubblichiamo. wolmuti non risponde di copie ottenute altrove o modificate da altri. Accanto ai file trovi l’impronta SHA-256 per controllarli.
+
+9. SEGNALAZIONI
+Per segnalare un problema scrivi a support@wolmuti.com. Usiamo ciò che ci scrivi per rispondere e per correggere il gioco.
+
+10. COMPONENTI DI TERZE PARTI
+Il Software include i caratteri Montserrat (© 2011 The Montserrat Project Authors) e Inter (© 2016 The Inter Project Authors), con licenza SIL Open Font License 1.1, che resta valida per quei componenti. Il testo è nel gioco.
+
+11. INTELLIGENZA ARTIFICIALE
+Il gioco è immaginato da noi e realizzato con l’aiuto dell’intelligenza artificiale: codice, disegni, testi e musica. Nel gioco non c’è un’intelligenza artificiale con cui si parla.
+
+12. MODIFICHE E AGGIORNAMENTI
+wolmuti può aggiornare, sospendere o interrompere il Software e aggiornare queste condizioni. Le nuove condizioni valgono dalla versione che le contiene. Il Software è gratuito: wolmuti non è obbligata a fornire assistenza o aggiornamenti.
+
+13. LEGGE APPLICABILE E FORO
+Queste condizioni sono regolate dalla legge italiana. Per ogni controversia è competente il foro di Padova. Se sei un consumatore è competente il foro del tuo luogo di residenza o domicilio. Se una clausola non è valida, le altre restano valide.
+
+14. LINGUA E APPROVAZIONE
+In caso di differenze fra le traduzioni vale il testo italiano. Ai sensi degli articoli 1341 e 1342 del Codice Civile approvi specificamente le clausole 4 (nessuna garanzia), 5 (limitazione di responsabilità), 12 (modifiche) e 13 (legge e foro).

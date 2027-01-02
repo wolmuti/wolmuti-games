@@ -1,0 +1,48 @@
+WOLMUTI PLAYS WITH COLOURS
+Licence
+Terms version: 1 – January 2027
+© 2027 Fly System di Toto Alex – wolmuti
+
+By playing in the browser, or by installing or launching the app (the “Software”), you accept these terms. If you do not accept them, do not use the Software.
+
+1. OWNER
+The Software is developed and distributed under the name wolmuti by Fly System di Toto Alex, Via Sant’Antonio 26, 35011 Campodarsego (PD), Italy, VAT no. IT04244390284 (“wolmuti”, “we”). Contact: support@wolmuti.com – website: wolmuti.com.
+
+2. FREE LICENCE
+wolmuti grants you a free, non-exclusive and non-transferable licence to install and use the Software. You may not sell, rent or distribute it as your own product, nor remove the references to wolmuti. All rights not expressly granted remain with wolmuti.
+
+3. NO PURCHASES AND NO ADVERTISING
+The game is free and is a test version. It contains no purchases, advertising or subscriptions.
+
+4. NO WARRANTY
+The Software is provided free of charge “as is”. To the extent permitted by law, wolmuti does not guarantee that it will work without errors or interruptions, on every device and browser, or that saved progress will not be lost.
+
+5. LIMITATION OF LIABILITY
+To the extent permitted by law, wolmuti is not liable for damage arising from using or being unable to use the Software. This does not affect liability for wilful misconduct or gross negligence, any other liability that the law does not allow to be excluded, or the rights of consumers.
+
+6. FAIR USE
+Use the Software lawfully. Do not modify it to harm other people or to spread harmful programs.
+
+7. YOUR DATA
+Pictures and settings stay on your device. The game does not collect or send data. The voice that reads the stories is your device’s own.
+
+8. WHERE TO DOWNLOAD IT
+Download the Software only from wolmuti.com, from wolmuti’s official pages or from the app stores where we publish it. wolmuti is not responsible for copies obtained elsewhere or modified by others. Next to the files you will find their SHA-256 checksum.
+
+9. REPORTS
+To report a problem, write to support@wolmuti.com. We use what you write to reply and to fix the game.
+
+10. THIRD-PARTY COMPONENTS
+The Software includes the Montserrat (© 2011 The Montserrat Project Authors) and Inter (© 2016 The Inter Project Authors) fonts, under the SIL Open Font License 1.1, which remains in force for those components. The text is in the game.
+
+11. ARTIFICIAL INTELLIGENCE
+The game was imagined by us and made with the help of artificial intelligence: code, drawings, texts and music. There is no artificial intelligence to talk to in the game.
+
+12. CHANGES AND UPDATES
+wolmuti may update, suspend or discontinue the Software and update these terms. New terms apply from the version that contains them. The Software is free: wolmuti has no obligation to provide support or updates.
+
+13. GOVERNING LAW AND JURISDICTION
+These terms are governed by Italian law. Any dispute falls under the jurisdiction of the court of Padua. If you are a consumer, the court of your place of residence or domicile has jurisdiction. If a clause is not valid, the others remain valid.
+
+14. LANGUAGE AND APPROVAL
+If translations differ, the Italian text prevails. Pursuant to articles 1341 and 1342 of the Italian Civil Code you specifically approve clauses 4 (no warranty), 5 (limitation of liability), 12 (changes) and 13 (law and jurisdiction).
