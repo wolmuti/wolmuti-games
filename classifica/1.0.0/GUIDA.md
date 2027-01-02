@@ -63,7 +63,7 @@ Un errore ha stato 4xx o 5xx e il campo `code` della tabella sopra.
 ## Regole
 
 - **Punteggio:** numero intero, totale migliore di chi gioca, non la singola partita. Il servizio conserva il più alto: inviarlo due volte non crea doppioni. `level` è il numero di livelli completati o il più lontano raggiunto, da 1 a 99999.
-- **Punti massimi per livello:** `rovescio` 200, `labirinto` 1.000, `attack` 1.000.000, da restringere: comunicate il massimo vero. Oltre si riceve `score`.
+- **Punti massimi per livello:** `rovescio` 200, `labirinto` 1.000, `attack` 200.000. Oltre si riceve `score`.
 - **Senza rete:** non si tiene una coda. Si rimanda il totale al livello successivo o all'apertura del menu.
 - **Con i trucchi attivi** non si invia.
 - **Difficoltà:** la classifica è una sola per gioco. Se serve, pesate i punti per difficoltà prima di inviarli.
